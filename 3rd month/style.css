@@ -1,0 +1,1894 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #ffdde9;
+    color: #542033;
+}
+
+
+/* LOGIN PAGE */
+
+#loginPage {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        hsl(340, 100%, 93%),
+        #ffa5c3
+    );
+}
+
+
+.login-box {
+    width: 380px;
+
+    padding: 40px;
+
+    background: rgb(255, 240, 240);
+
+    border: 2px solid #d94c7d;
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        5px 25px 50px rgba(120, 40, 70, 0.15);
+}
+
+
+.heart {
+    font-size: 55px;
+
+    margin-bottom: 10px;
+}
+
+
+.login-box h1 {
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+.login-box > p {
+    color: #8b5267;
+
+    margin-bottom: 25px;
+}
+
+
+/* FORM */
+
+form {
+    text-align: left;
+}
+
+
+label {
+    display: block;
+
+    margin-top: 15px;
+    margin-bottom: 7px;
+
+    font-weight: bold;
+}
+
+
+input {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #e5b7c8;
+
+    border-radius: 10px;
+
+    outline: none;
+}
+
+
+input:focus {
+    border-color: #d94c7d;
+}
+
+
+button {
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 25px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #d94c7d;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+
+button:hover {
+    background: #b92f61;
+}
+
+
+/* MAIN PAGE */
+
+#mainPage {
+    display: none;
+
+    min-height: 100vh;
+
+    text-align: center;
+
+    padding: 100px 20px;
+}
+
+
+#mainPage h1 {
+    font-size: 50px;
+
+    color: #b72f63;
+}
+
+
+#mainPage p {
+    margin-top: 20px;
+
+    font-size: 20px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            #ffd4e2,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 90% 70%,
+            #ffabca,
+            transparent 25%
+        ),
+        #fff5f8;
+}
+
+
+.small-title {
+    color: #c34872;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    font-weight: bold;
+}
+
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 75px);
+
+    color: #5b1f36;
+
+    margin: 15px 0;
+}
+
+
+.hero p:not(.small-title) {
+    max-width: 650px;
+
+    color: #805467;
+
+    line-height: 1.7;
+
+    font-size: 18px;
+}
+
+
+.scroll-button {
+    width: auto;
+
+    padding: 14px 25px;
+
+    margin-top: 25px;
+}
+
+
+/* MEMORIES */
+
+.memories {
+    padding: 90px 7%;
+
+    text-align: center;
+
+    background: #fff5f8;
+}
+
+
+.memories h2 {
+    font-size: clamp(32px, 5vw, 50px);
+
+    margin: 12px 0;
+}
+
+
+.description {
+    color: #916477;
+
+    margin-bottom: 40px;
+}
+
+
+/* PHOTO GRID */
+
+.photo-grid {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* PHOTO CARD */
+
+.photo-card {
+    background: white;
+
+    padding: 12px 12px 20px;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(100, 30, 55, 0.12);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    cursor: pointer;
+}
+
+
+.photo-card:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+
+.photo-card:nth-child(odd) {
+    transform: rotate(-2deg);
+}
+
+
+.photo-card:hover {
+    transform:
+        translateY(-10px)
+        rotate(0deg);
+
+    box-shadow:
+        0 20px 35px
+        rgba(100, 30, 55, 0.18);
+}
+
+
+.photo-card img {
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 5px;
+}
+
+
+.photo-card h3 {
+    margin-top: 15px;
+
+    color: #71324b;
+
+    font-size: 20px;
+}
+
+
+.photo-card p {
+    color: #916477;
+
+    font-size: 14px;
+
+    margin-top: 7px;
+}
+
+/* PHOTO POPUP */
+
+.modal {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 100;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background:
+        rgba(55, 10, 30, 0.8);
+}
+
+
+.photo-modal {
+    position: relative;
+
+    max-width: 850px;
+
+    width: 90%;
+
+    text-align: center;
+}
+
+
+.photo-modal img {
+    max-width: 100%;
+
+    max-height: 75vh;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 20px 50px
+        rgba(0, 0, 0, 0.3);
+}
+
+
+#modalCaption {
+    color: white;
+
+    font-size: 18px;
+
+    margin-top: 15px;
+}
+
+
+/* CLOSE BUTTON */
+
+.close-button {
+    position: absolute;
+
+    top: -20px;
+
+    right: -20px;
+
+    width: 45px;
+
+    height: 45px;
+
+    padding: 0;
+
+    margin: 0;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: white;
+
+    color: #b72f63;
+
+    font-size: 30px;
+
+    line-height: 45px;
+
+    cursor: pointer;
+
+    z-index: 2;
+}
+
+
+.close-button:hover {
+    background: #ffdce8;
+}
+
+/* =========================
+   GIFT SECTION
+========================= */
+
+.gifts {
+    padding: 100px 7%;
+
+    text-align: center;
+
+    background: #fff0f5;
+}
+
+
+.gifts h2 {
+    font-size: clamp(32px, 5vw, 50px);
+
+    margin: 12px 0;
+}
+
+
+/* GIFT GRID */
+
+.gift-grid {
+    max-width: 1100px;
+
+    margin: 45px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* GIFT CARD */
+
+.gift-card {
+    padding: 30px 20px;
+
+    background: rgba(255,255,255,0.9);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(100,30,55,0.1);
+
+    transition: 0.3s;
+}
+
+
+.gift-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 20px 40px
+        rgba(100,30,55,0.15);
+}
+
+
+.gift-card h3 {
+    margin-top: 15px;
+
+    font-size: 22px;
+
+    color: #71324b;
+}
+
+
+.gift-card p {
+    color: #916477;
+
+    line-height: 1.6;
+
+    margin-top: 8px;
+}
+
+
+/* =========================
+   BOUQUET
+========================= */
+
+.bouquet {
+    height: 190px;
+
+    position: relative;
+}
+
+
+.flower {
+    position: absolute;
+
+    font-size: 50px;
+
+    transition: 0.3s;
+}
+
+
+.flower1 {
+    left: 22%;
+    top: 35px;
+}
+
+
+.flower2 {
+    left: 40%;
+    top: 5px;
+}
+
+
+.flower3 {
+    left: 55%;
+    top: 35px;
+}
+
+
+.flower4 {
+    left: 32%;
+    top: 70px;
+}
+
+
+.flower5 {
+    left: 62%;
+    top: 70px;
+}
+
+
+.bouquet:hover .flower {
+    transform:
+        translateY(-8px)
+        rotate(5deg);
+}
+
+
+.stems {
+    position: absolute;
+
+    left: 32%;
+
+    top: 105px;
+
+    font-size: 45px;
+
+    transform: rotate(5deg);
+}
+
+
+.wrapping {
+    position: absolute;
+
+    left: 43%;
+
+    top: 125px;
+
+    font-size: 50px;
+}
+
+
+/* =========================
+   CAKE
+========================= */
+
+.cake {
+    height: 190px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+
+.candle {
+    font-size: 35px;
+
+    transition: 0.3s;
+}
+
+
+.cake:hover .candle {
+    transform:
+        translateY(-5px)
+        rotate(5deg);
+}
+
+
+.cake-top {
+    color: #d94c7d;
+
+    letter-spacing: 8px;
+
+    font-size: 18px;
+}
+
+
+.cake-body {
+    font-size: 90px;
+
+    transition: 0.3s;
+}
+
+
+.cake:hover .cake-body {
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   ENVELOPE
+========================= */
+
+/* =========================
+   ENVELOPE
+========================= */
+
+.envelope {
+    position: relative;
+
+    width: 200px;
+    height: 140px;
+
+    margin: 30px auto 35px;
+
+    cursor: pointer;
+
+    perspective: 800px;
+
+    transition:
+        transform 0.3s ease;
+}
+
+
+.envelope:hover {
+    transform:
+        translateY(-8px)
+        rotate(-2deg);
+}
+
+
+/* BACK OF ENVELOPE */
+
+.envelope-back {
+    position: absolute;
+
+    inset: 0;
+
+    background: #f3afc6;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(100, 30, 55, 0.18);
+
+    z-index: 1;
+}
+
+
+/* LETTER INSIDE */
+
+.envelope-letter {
+    position: absolute;
+
+    left: 50%;
+
+    bottom: 15px;
+
+    transform:
+        translateX(-50%);
+
+    width: 145px;
+    height: 100px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #fffdf5;
+
+    font-size: 38px;
+
+    border-radius: 3px;
+
+    z-index: 2;
+
+    transition:
+        transform 0.8s ease;
+}
+
+
+/* ENVELOPE FLAP */
+
+.envelope-flap {
+    position: absolute;
+
+    inset: 0;
+
+    background: #e99ab8;
+
+    clip-path:
+        polygon(
+            0 0,
+            50% 62%,
+            100% 0
+        );
+
+    border-radius: 8px 8px 0 0;
+
+    transform-origin: top center;
+
+    z-index: 4;
+
+    transition:
+        transform 0.8s ease;
+}
+
+
+/* HEART */
+
+.envelope-heart {
+    position: absolute;
+
+    left: 50%;
+    top: 58%;
+
+    transform:
+        translate(-50%, -50%);
+
+    font-size: 34px;
+
+    z-index: 5;
+
+    transition:
+        opacity 0.3s ease;
+}
+
+
+/* OPENING STATE */
+
+.envelope.opening .envelope-flap {
+    transform:
+        rotateX(180deg);
+}
+
+
+.envelope.opening .envelope-letter {
+    transform:
+        translateX(-50%)
+        translateY(-55px);
+}
+
+
+.envelope.opening .envelope-heart {
+    opacity: 0;
+}
+
+.envelope:hover {
+    transform:
+        translateY(-8px)
+        rotate(-2deg);
+}
+
+
+
+
+/* =========================
+   LETTER POPUP
+========================= */
+
+.letter-modal {
+    position: relative;
+
+    width: min(700px, 92vw);
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 20px;
+}
+
+
+.letter-paper {
+    position: relative;
+
+    min-height: 650px;
+
+    padding: 60px 65px 55px 80px;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #fffdf5 0px,
+            #fffdf5 31px,
+            #eadde1 32px
+        );
+
+    color: #513c43;
+
+    border-radius: 3px;
+
+    box-shadow:
+        0 25px 60px
+        rgba(0, 0, 0, 0.35);
+
+    text-align: left;
+
+    line-height: 1.9;
+
+    transform: rotate(-1deg);
+
+    animation:
+        paperAppear 0.7s ease;
+}
+
+
+/* RED MARGIN */
+
+.letter-paper::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: 55px;
+
+    width: 2px;
+
+    background:
+        rgba(220, 100, 120, 0.25);
+}
+
+
+/* HEART */
+
+.letter-paper::after {
+    content: "❤️";
+
+    position: absolute;
+
+    top: 25px;
+    right: 30px;
+
+    font-size: 24px;
+
+    opacity: 0.7;
+}
+
+
+.letter-paper h2 {
+    font-family: Georgia, serif;
+
+    color: #8e2f54;
+
+    font-size: 30px;
+
+    margin-bottom: 25px;
+}
+
+
+.letter-paper p {
+    margin: 18px 0;
+}
+
+
+.letter-date {
+    text-align: right;
+
+    color: #a17785;
+
+    font-size: 13px;
+}
+
+
+.letter-signature {
+    text-align: right;
+
+    margin-top: 45px !important;
+
+    color: #8e2f54;
+
+    font-size: 18px;
+}
+
+
+@keyframes paperAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(30px)
+            rotate(-4deg)
+            scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            rotate(-1deg)
+            scale(1);
+    }
+
+}
+
+/* =========================
+   BOUQUET POPUP
+========================= */
+
+.bouquet {
+    cursor: pointer;
+}
+
+
+.bouquet-popup {
+    position: relative;
+
+    width: min(550px, 90vw);
+
+    padding: 40px 30px;
+
+    background: #fff5f8;
+
+    border-radius: 30px;
+
+    text-align: center;
+
+    box-shadow:
+        0 25px 60px
+        rgba(0, 0, 0, 0.3);
+
+    animation: popupAppear 0.4s ease;
+}
+
+
+.bouquet-popup h2 {
+    color: #8e2f54;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   REALISTIC-STYLE BOUQUET
+========================= */
+
+.big-bouquet {
+    position: relative;
+
+    width: 330px;
+    height: 360px;
+
+    margin: 15px auto 10px;
+}
+
+
+/* FLOWER GROUP */
+
+.bouquet-flowers {
+    position: absolute;
+
+    top: 25px;
+    left: 50%;
+
+    width: 280px;
+    height: 170px;
+
+    transform: translateX(-50%);
+}
+
+
+/* INDIVIDUAL FLOWERS */
+
+.bouquet-flower {
+    position: absolute;
+
+    font-size: 75px;
+
+    z-index: 3;
+
+    filter:
+        drop-shadow(
+            0 5px 4px
+            rgba(90, 30, 50, 0.15)
+        );
+
+    animation:
+        bouquetFloat 3s ease-in-out infinite;
+}
+
+
+/* Small gift-card bouquet icon: show a single centered rose */
+.bouquet .flower {
+    display: none;
+}
+
+.bouquet .flower-rose {
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 80px;
+    line-height: 1;
+}
+
+.bouquet .stems {
+    position: absolute;
+    left: 50%;
+    top: calc(50% + 58px);
+    transform: translateX(-50%);
+    font-size: 48px;
+}
+
+.bouquet .wrapping {
+    position: absolute;
+    left: 50%;
+    top: calc(50% + 100px);
+    transform: translateX(-50%);
+    font-size: 60px;
+}
+
+.bouquet:hover .flower-rose {
+    transform: translate(-50%, -54%) rotate(3deg);
+}
+
+/* =========================
+   BOUQUET FLOWERS
+========================= */
+
+.bouquet-flowers {
+    position: absolute;
+
+    top: 35px;
+    left: 50%;
+
+    width: 300px;
+    height: 180px;
+
+    transform: translateX(-50%);
+
+    z-index: 5;
+}
+
+
+/* =========================
+   INDIVIDUAL FLOWERS
+========================= */
+
+.bouquet-flower {
+    position: absolute;
+
+    font-size: 75px;
+
+    line-height: 1;
+
+    z-index: 5;
+
+    filter:
+        drop-shadow(
+            0 5px 4px
+            rgba(90, 30, 50, 0.15)
+        );
+
+    animation:
+        bouquetFloat 3s ease-in-out infinite;
+}
+
+
+/* =========================
+   CENTER FLOWER
+========================= */
+
+.main-flower {
+    left: 35%;
+    top: 45px;
+
+    transform:
+        translateX(-20%)
+        scale(1.1);
+
+    z-index: 7;
+}
+
+
+/* =========================
+   LEFT FLOWERS
+========================= */
+
+.rose-left {
+    left: 25px;
+    top: 89px;
+
+    transform:
+        rotate(-15deg);
+
+    z-index: 5;
+}
+
+
+.tulip-left {
+    left: 77px;
+    top: 79px;
+
+    transform:
+        rotate(-7deg);
+
+    z-index: 6;
+}
+
+
+/* =========================
+   RIGHT FLOWERS
+========================= */
+
+.tulip-right {
+    right: 60px;
+    top: 79px;
+
+    transform:
+        rotate(7deg);
+
+    z-index: 6;
+}
+
+
+.rose-right {
+    right: 15px;
+    top: 89px;
+
+    transform:
+        rotate(15deg);
+
+    z-index: 5;
+}
+
+
+/* =========================
+   LEAVES
+========================= */
+
+.bouquet-leaves {
+    position: absolute;
+
+    top: 155px;
+    left: 50%;
+
+    transform:
+        translateX(-50%)
+        rotate(-5deg);
+
+    font-size: 48px;
+
+    letter-spacing: -18px;
+
+    white-space: nowrap;
+
+    z-index: 4;
+}
+
+
+/* =========================
+   STEMS
+========================= */
+
+.bouquet-stems {
+    position: absolute;
+
+    top: 185px;
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    font-size: 70px;
+
+    line-height: 0.7;
+
+    color: #527a52;
+
+    letter-spacing: -20px;
+
+    white-space: nowrap;
+
+    z-index: 3;
+}
+
+
+/* =========================
+   WRAPPING PAPER
+========================= */
+
+.bouquet-paper {
+    position: absolute;
+
+    left: 50%;
+    bottom: 20px;
+
+    width: 190px;
+    height: 125px;
+
+    transform:
+        translateX(-50%)
+        rotate(2deg);
+
+    background:
+        linear-gradient(
+            135deg,
+            #f8dce5,
+            #f3b9cc
+        );
+
+    clip-path:
+        polygon(
+            5% 0,
+            95% 0,
+            75% 100%,
+            25% 100%
+        );
+
+    z-index: 6;
+
+    box-shadow:
+        0 8px 15px
+        rgba(80, 30, 50, 0.15);
+}
+
+
+/* =========================
+   SECOND PAPER LAYER
+========================= */
+
+.bouquet-paper::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        rgba(255, 255, 255, 0.25);
+
+    clip-path:
+        polygon(
+            50% 0,
+            95% 0,
+            75% 100%,
+            50% 100%
+        );
+}
+
+
+/* =========================
+   RIBBON
+========================= */
+
+.bouquet-ribbon {
+    position: absolute;
+
+    left: 50%;
+    top: 45%;
+
+    transform:
+        translate(-50%, -50%);
+
+    font-size: 45px;
+
+    z-index: 10;
+}
+
+
+/* =========================
+   BOUQUET ANIMATION
+========================= */
+
+@keyframes bouquetFloat {
+
+    0%, 100% {
+        transform:
+            translateY(0)
+            rotate(-2deg);
+    }
+
+    50% {
+        transform:
+            translateY(-5px)
+            rotate(2deg);
+    }
+
+}
+
+/* =========================
+   CAKE POPUP
+========================= */
+
+.cake {
+    cursor: pointer;
+}
+
+
+.cake-popup {
+    position: relative;
+
+    width: min(550px, 90vw);
+
+    padding: 50px 40px;
+
+    background: #fff7fa;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 25px 70px
+        rgba(80, 25, 50, 0.3);
+
+    animation: cakePopupAppear 0.5s ease;
+}
+
+
+.cake-popup h2 {
+    color: #a52d5d;
+
+    font-family: Georgia, serif;
+
+    font-size: 30px;
+
+    margin-bottom: 8px;
+}
+
+.cake-subtitle {
+    color: #805467;
+
+    font-size: 17px;
+
+    margin-bottom: 25px;
+}
+
+.big-cake {
+    position: relative;
+
+    width: 280px;
+    height: 260px;
+
+    margin: 0 auto;
+}
+
+/* CAKE */
+
+.big-cake-body {
+    position: absolute;
+
+    left: 50%;
+    bottom: 10px;
+
+    transform:
+        translateX(-50%);
+
+    font-size: 170px;
+
+    line-height: 1;
+
+    filter:
+        drop-shadow(
+            0 8px 8px
+            rgba(80, 30, 50, 0.2)
+        );
+
+    animation:
+        cakeFloat 3s ease-in-out infinite;
+}
+
+
+.big-cake:hover {
+    transform: scale(1.05);
+}
+
+
+/* CANDLE */
+
+.big-candle {
+    position: absolute;
+
+    left: 50%;
+    top: 15px;
+
+    transform:
+        translateX(-50%);
+
+    font-size: 65px;
+
+    cursor: pointer;
+
+    z-index: 5;
+
+    transition:
+        transform 0.2s ease;
+}
+
+.big-candle:hover {
+    transform:
+        translateX(-50%)
+        translateY(-5px)
+        scale(1.1);
+}
+
+
+.big-cake-top {
+    color: #d94c7d;
+
+    font-size: 24px;
+
+    letter-spacing: 10px;
+}
+
+/* HEART DECORATION */
+
+.cake-top-decoration {
+    position: absolute;
+
+    left: 50%;
+    top: 85px;
+
+    transform:
+        translateX(-50%);
+
+    font-size: 25px;
+
+    letter-spacing: 5px;
+
+    z-index: 4;
+}
+
+
+.cake-message {
+    color: #b72f63;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    line-height: 1.6;
+
+    margin-top: 10px;
+}
+
+
+.cake-hint {
+    color: #916477;
+
+    font-size: 14px;
+
+    margin-top: 10px;
+}
+
+/* ANIMATIONS */
+
+@keyframes cakePopupAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            scale(0.85)
+            translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            scale(1)
+            translateY(0);
+    }
+
+}
+
+
+@keyframes cakeFloat {
+
+    0%, 100% {
+        transform:
+            translateX(-50%)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateX(-50%)
+            translateY(-6px);
+    }
+
+}
+
+/* =========================
+   FINAL SECTION
+========================= */
+
+.final-section {
+    min-height: 650px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 25px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            180deg,
+            #fff5f8,
+            #fce5ed
+        );
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+.final-content {
+    max-width: 700px;
+
+    animation:
+        finalAppear 1s ease;
+}
+
+
+.final-content h2 {
+    margin-top: 10px;
+
+    font-family: Georgia, serif;
+
+    font-size: 42px;
+
+    color: #9c315b;
+}
+
+
+.heart-divider {
+    margin: 25px 0;
+
+    color: #d64b7b;
+
+    font-size: 22px;
+
+    letter-spacing: 3px;
+}
+
+
+.final-message {
+    max-width: 600px;
+
+    margin: 18px auto;
+
+    color: #704557;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+.final-content h3 {
+    margin-top: 40px;
+
+    color: #b72f63;
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+}
+
+
+.final-signature {
+    margin-top: 25px;
+
+    color: #805467;
+
+    line-height: 1.8;
+}
+
+
+.final-signature strong {
+    color: #a52d5d;
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.final-section::before {
+    content: "❤️  ♡  💗  ♡  ❤️";
+
+    position: absolute;
+
+    top: 12%;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    width: 100%;
+
+    text-align: center;
+
+    font-size: 25px;
+
+    opacity: 0.35;
+
+    letter-spacing: 35px;
+
+    animation:
+        heartFloat 4s ease-in-out infinite;
+}
+
+
+@keyframes finalAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+@keyframes heartFloat {
+
+    0%, 100% {
+        transform:
+            translateX(-50%)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateX(-50%)
+            translateY(-12px);
+    }
+
+}
+
+/* BACK TO TOP */
+
+.back-to-top {
+    display: none;
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #b72f63;
+
+    color: white;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 20px
+        rgba(100, 30, 60, 0.25);
+
+    z-index: 500;
+
+    transition:
+        transform 0.25s ease;
+}
+
+
+.back-to-top.visible {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-to-top:hover {
+    transform:
+        translateY(-5px);
+}
+
+/* =========================
+   LOGIN TRANSITION
+========================= */
+
+#loginPage {
+    opacity: 1;
+    transition: opacity 0.8s ease;
+}
+
+#loginPage.login-fade-out {
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+/* MAIN PAGE STARTING STATE */
+
+#mainPage {
+    opacity: 0;
+    transition: opacity 1.2s ease;
+}
+
+#mainPage.show-main {
+    opacity: 1;
+}
+
+
+/* WELCOME MESSAGE */
+
+.welcome-message {
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+
+    background: #fff5f8;
+
+    z-index: 2000;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.6s ease;
+}
+
+.welcome-message.active {
+    opacity: 1;
+}
+
+
+.welcome-message .heart {
+    font-size: 65px;
+
+    animation:
+        welcomeHeart 1s ease-in-out infinite;
+}
+
+
+.welcome-message h1 {
+    margin-top: 15px;
+
+    color: #a52d5d;
+
+    font-family: Georgia, serif;
+
+    font-size: 38px;
+}
+
+
+.welcome-message p {
+    color: #805467;
+
+    font-size: 17px;
+}
+
+
+@keyframes welcomeHeart {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+/* =========================
+   SCROLL PROGRESS
+========================= */
+
+#scrollProgress {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 0%;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #d94c7d,
+        #f29bb8,
+        #b72f63
+    );
+
+    z-index: 9999;
+
+    transition: width 0.05s linear;
+}
+
+
+/* =========================
+   SECTION REVEAL
+========================= */
+
+.reveal {
+    opacity: 0;
+
+    transform:
+        translateY(40px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+
+.reveal.show {
+    opacity: 1;
+
+    transform:
+        translateY(0);
+}

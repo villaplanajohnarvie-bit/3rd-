@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Love ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+    <section id="loginPage">
+
+        <div class="login-box">
+
+            <div class="heart">❤️</div>
+
+            <h1>For My Love</h1>
+
+            <p>
+                A little surprise for my hubby
+            </p>
+
+            <form id="loginForm">
+
+                <label>Your Name</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your name"
+                >
+
+                <label>Our Monthsary</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="mm/dd/yyyy"
+                >
+
+                <button type="submit">
+                    Open My Surprise 
+                </button>
+
+                <p id="error"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+<!-- WELCOME TRANSITION -->
+
+<div
+    id="welcomeMessage"
+    class="welcome-message"
+>
+
+    <div class="heart">
+        ❤️
+    </div>
+
+    <h1>
+        Welcome, Hubbyy ❤️
+    </h1>
+
+    <p>
+        1, 2, 3 kanya kanya na...
+    </p>
+
+</div>
+
+    <!-- MAIN WEBSITE -->
+    <!-- MAIN WEBSITE -->
+<main id="mainPage">
+
+    <!-- HERO -->
+    <section class="hero reveal">
+
+        <p class="small-title">
+            HAPPY 3RD MONTHSARY
+        </p>
+
+        <h1>
+            To My Favorite Person ❤️
+        </h1>
+
+        <p>
+            Six months of us, and three months of making
+            beautiful memories together.
+        </p>
+
+        <button
+            class="scroll-button"
+            onclick="document.getElementById('memories').scrollIntoView({behavior: 'smooth'})"
+        >
+            See my presents ↓
+        </button>
+
+    </section>
+
+
+    <!-- MEMORIES -->
+    <section id="memories" class="memories reveal">
+
+        <p class="small-title">
+            Some of your pictures that I love the most
+        </p>
+
+        <h2>
+            My Love, My Life, My Everything.....
+        </h2>
+
+        <p class="description">
+            Consistently beautiful, always loved.
+        </p>
+
+
+        <div class="photo-grid">
+
+    <!-- PHOTO 1 -->
+    <div
+        class="photo-card"
+        onclick="openPhoto(
+            'images/photo1.jpg',
+            'One of my favorite pictures of you. ❤️'
+        )"
+    >
+
+        <img
+            src="images/photo1.jpg"
+            alt="Simple yet stunning"
+        >
+
+        <h3>My Girlfriend ❤️</h3>
+
+        <p>
+            Simple yet stunning.
+        </p>
+
+    </div>
+
+
+    <!-- PHOTO 2 -->
+    <div
+        class="photo-card"
+        onclick="openPhoto(
+            'images/photo2.jpg',
+            'Cuteee hmppp. 💕'
+        )"
+    >
+
+        <img
+            src="images/photo2.jpg"
+            alt="Our second memory"
+        >
+
+        <h3>Wifeyy 💕</h3>
+
+        <p>
+            Cutieee hmppp.
+        </p>
+
+    </div>
+
+
+    <!-- PHOTO 3 -->
+    <div
+        class="photo-card"
+        onclick="openPhoto(
+            'images/photo3.jpg',
+            'Super beautiful. 🌷'
+        )"
+    >
+
+        <img
+            src="images/photo3.jpg"
+            alt="Starstruck na naman"
+        >
+
+        <h3>Hubbyy 🌷</h3>
+
+        <p>
+            Starstruck na naman.
+        </p>
+
+    </div>
+
+
+    <!-- PHOTO 4 -->
+    <div
+        class="photo-card"
+        onclick="openPhoto(
+            'images/photo4.jpg',
+            'Pinopormahan ako neto. 🥰'
+        )"
+    >
+
+        <img
+            src="images/photo4.jpg"
+            alt="Pinopormahan ako neto"
+        >
+
+        <h3>Asawa koo 🥰</h3>
+
+        <p>
+            Pinopormahan ako neto.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- GIFT SECTION -->
+
+<section class="gifts reveal">
+
+    <p class="small-title">
+        A LITTLE SOMETHING FOR YOU
+    </p>
+
+    <h2>
+        Flowers, Cake & A Letter 🌷🎂💌
+    </h2>
+
+    <p class="description">
+        I couldn't give you these personally...
+        so I made them here instead. ❤️
+    </p>
+
+
+    <div class="gift-grid">
+
+
+        <!-- FLOWERS -->
+
+       <!-- FLOWERS -->
+
+<div class="gift-card">
+
+    <div
+        class="bouquet"
+        onclick="openBouquet()"
+    >
+        <div class="flower flower-rose">🌹</div>
+
+        <div class="stems"></div>
+
+        <div class="wrapping"></div>
+
+    </div>
+
+    <h3>
+        A Bouquet For You 🌷
+    </h3>
+
+    <p>
+        Click the bouquet for a little surprise.
+    </p>
+
+</div>
+
+
+
+        <!-- CAKE -->
+
+        <!-- CAKE -->
+
+<div class="gift-card">
+
+    <div
+        class="cake"
+        onclick="openCake()"
+    >
+
+        <div class="candle">
+            🕯️
+        </div>
+
+        <div class="cake-top">
+            ♡ ♡ ♡
+        </div>
+
+        <div class="cake-body">
+            🎂
+        </div>
+
+    </div>
+
+    <h3>
+        A Cake For Us 🎂
+    </h3>
+
+    <p>
+        Click the cake for a little surprise.
+    </p>
+
+</div>
+
+
+
+        <!-- LETTER -->
+
+       <!-- LETTER -->
+
+<div class="gift-card">
+
+    <div
+        class="envelope"
+        onclick="openLetter()"
+    >
+
+        <div class="envelope-back"></div>
+
+        <div class="envelope-letter">
+            💌
+        </div>
+
+        <div class="envelope-flap"></div>
+
+        <div class="envelope-heart">
+            ❤️
+        </div>
+
+    </div>
+
+    <h3>
+        A Letter For You 💌
+    </h3>
+
+    <p>
+        Click the envelope to open it.
+    </p>
+
+</div>
+
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- PHOTO POPUP -->
+
+<div id="photoModal" class="modal">
+
+    <div class="photo-modal">
+
+        <button
+            class="close-button"
+            onclick="closePhoto()"
+        >
+            ×
+        </button>
+
+
+        <img
+            id="modalImage"
+            src=""
+            alt="Our memory"
+        >
+
+
+        <p id="modalCaption"></p>
+
+    </div>
+
+</div>
+
+<!-- LETTER POPUP -->
+
+<div id="letterModal" class="modal">
+
+    <div class="letter-modal">
+
+        <button
+            class="close-button"
+            onclick="closeLetter()"
+        >
+            ×
+        </button>
+
+
+        <div class="letter-paper">
+
+            <p class="letter-date">
+                August 16, 2026
+            </p>
+
+
+            <h2>
+                To My Love, ❤️
+            </h2>
+
+
+            <p>
+                Happy 3rd monthsary, love. ❤️
+            </p>
+
+
+            <p>
+                It's crazy to think that we've already
+                shared six months together, and now we're
+                celebrating another little milestone
+                in our story.
+            </p>
+
+
+            <p>
+                Thank you for being someone who makes
+                my ordinary days feel special. I
+                appreciate every laugh, every conversation,
+                every memory, and every moment we get
+                to spend together.
+            </p>
+
+
+            <p>
+                This little website is just a small way
+                of showing you how much you mean to me.
+                I hope whenever you look at these website pages,
+                you remember how much I love you.
+            </p>
+
+
+            <p>
+                Happy 3rd monthsary, my love, my girlfriend, my wife and my hubby.
+                Here's to many more months and years
+                together. 💗
+            </p>
+
+
+            <p class="letter-signature">
+
+                Always yours,<br>
+
+                <strong>
+                    Your hubby, <br> 
+                </strong>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- BOUQUET POPUP -->
+
+<div id="bouquetModal" class="modal">
+
+    <div class="bouquet-popup">
+
+        <button
+            class="close-button"
+            onclick="closeBouquet()"
+        >
+            ×
+        </button>
+
+        <h2>
+            A Bouquet For My Love 🌷
+        </h2>
+
+        <div class="big-bouquet">
+
+    <div class="bouquet-flowers">
+
+        <span class="bouquet-flower rose-left">🌹</span>
+        <span class="bouquet-flower tulip-left">🌷</span>
+        <span class="bouquet-flower main-flower">🌸</span>
+        <span class="bouquet-flower tulip-right">🌷</span>
+        <span class="bouquet-flower rose-right">🌹</span>
+
+    </div>
+
+    <div class="bouquet-leaves">
+        
+    </div>
+
+    <div class="bouquet-stems">
+        │││
+    </div>
+
+    <div class="bouquet-paper">
+        <div class="bouquet-ribbon">
+            🎀
+        </div>
+    </div>
+
+</div>
+
+        <p class="bouquet-message">
+            These flowers are for the most beautiful
+            person in my life. ❤️
+        </p>
+
+        <p>
+            If I could, I'd give you a real bouquet
+            every time you made me smile.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CAKE POPUP -->
+
+<div id="cakeModal" class="modal">
+
+    <div class="cake-popup">
+
+        <button
+            class="close-button"
+            onclick="closeCake()"
+        >
+            ×
+        </button>
+
+        <h2>
+            A Cake For Us 🎂❤️
+        </h2>
+
+        <p class="cake-subtitle">
+            Make a wish, my love...
+        </p>
+
+
+        <div class="big-cake">
+
+            <div
+                id="bigCandle"
+                class="big-candle"
+                onclick="blowCandle()"
+            >
+                🕯️
+            </div>
+
+            <div class="cake-top-decoration">
+                ❤️ ❤️ ❤️
+            </div>
+
+            <div class="big-cake-body">
+                🎂
+            </div>
+
+        </div>
+
+
+        <p
+            id="cakeMessage"
+            class="cake-message"
+        >
+            Click the candle and make a wish. ✨
+        </p>
+
+    </div>
+
+</div>
+
+<!-- FINAL MESSAGE -->
+<section class="final-section reveal">
+
+    <div class="final-content">
+
+        <p class="small-title">
+            AND THIS IS ONLY THE BEGINNING ❤️
+        </p>
+
+        <h2>
+            Six Months of Us
+        </h2>
+
+        <div class="heart-divider">
+            ♡ ───── ❤️ ───── ♡
+        </div>
+
+        <p class="final-message">
+            Three months as officially ours,
+            six months since our story began.
+        </p>
+
+        <p class="final-message">
+            Thank you for every laugh, every conversation,
+            every memory, and every little moment we've
+            shared together.
+        </p>
+
+        <p class="final-message">
+            I may not always be able to give you
+            everything in person, but I'll always
+            find little ways to remind you how special
+            you are to me.
+        </p>
+
+        <h3>
+            Happy 3rd Monthsary, Ashley. ❤️
+        </h3>
+
+        <p class="final-signature">
+            Here's to many more months and years together.
+            <br>
+            <strong>Always yours, Your hubby. 💗</strong>
+        </p>
+
+    </div>
+
+</section>
+
+<button
+    id="backToTopBtn"
+    class="back-to-top"
+    onclick="window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    })"
+>
+    ↑
+</button>
+
+    <script src="script.js"></script>
+
+</body>
+
+<div id="scrollProgress"></div>
+
+</html>
